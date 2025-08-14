@@ -1,15 +1,51 @@
+# === Android Studio & IntelliJ ===
+.idea/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+*.ipr
+*.iws
+out/
+
+# === Gradle ===
+.gradle/
+build/
+**/build/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+
+# === Local config ===
 local.properties
+*.local
+*.env
+
+# === Log & temp files ===
+*.log
+*.tmp
+*.temp
+
+# === Android specific ===
+captures/
+.externalNativeBuild/
+.cxx/
+
+# === Generated files ===
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.jar
+*.war
+*.ear
+
+# === OS-specific ===
+.DS_Store
+Thumbs.db
+
+# === Keystore files (do NOT commit secrets) ===
+*.jks
+*.keystore
+key.properties
+
+# === Kotlin/Java ===
+*.kt~
+*.java~
