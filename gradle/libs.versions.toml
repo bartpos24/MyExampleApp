@@ -42,4 +42,7 @@ threetenbp = { group = "org.threeten", name = "threetenbp", version.ref = "three
 android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
 openapi-generator = { id = "org.openapi.generator", version.ref = "openapi-generator" }
+android-library = { id = "com.android.library"}
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize"}
+kotlin-kapt = { id = "org.jetbrains.kotlin.kapt"}
 

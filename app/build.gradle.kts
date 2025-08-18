@@ -64,4 +64,6 @@ dependencies {
     implementation(libs.okhttp.logging)
     implementation(libs.gson)
     implementation(libs.threetenbp)
+
+    implementation(project(":web")) // Include the web module for OpenAPI generated code
 }

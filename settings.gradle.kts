@@ -21,4 +21,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "MyExampleApp"
 include(":app")
+include(":web")
  
