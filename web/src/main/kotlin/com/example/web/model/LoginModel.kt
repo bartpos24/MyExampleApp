@@ -17,7 +17,8 @@ package com.example.web.model
 
 import com.example.web.model.ELoginType
 
-import com.google.gson.annotations.SerializedName
+import com.squareup.moshi.Json
+import com.squareup.moshi.JsonClass
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 
@@ -34,16 +35,16 @@ import kotlinx.parcelize.Parcelize
 
 data class LoginModel (
 
-    @SerializedName("username")
+    @Json(name = "username")
     val username: kotlin.String,
 
-    @SerializedName("passowrd")
+    @Json(name = "passowrd")
     val passowrd: kotlin.String,
 
-    @SerializedName("ssaid")
+    @Json(name = "ssaid")
     val ssaid: kotlin.String? = null,
 
-    @SerializedName("loginType")
+    @Json(name = "loginType")
     val loginType: ELoginType? = null
 
 ) : Parcelable

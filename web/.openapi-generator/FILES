@@ -1,9 +1,7 @@
-.openapi-generator-ignore
 README.md
 build.gradle
 docs/LoginApi.md
 docs/ProductApi.md
-docs/WeatherForecastApi.md
 gradle/wrapper/gradle-wrapper.jar
 gradle/wrapper/gradle-wrapper.properties
 gradlew
@@ -11,7 +9,6 @@ gradlew.bat
 settings.gradle
 src/main/kotlin/com/example/web/api/LoginApi.kt
 src/main/kotlin/com/example/web/api/ProductApi.kt
-src/main/kotlin/com/example/web/api/WeatherForecastApi.kt
 src/main/kotlin/com/example/web/model/Barcode.kt
 src/main/kotlin/com/example/web/model/ELoginType.kt
 src/main/kotlin/com/example/web/model/LoginModel.kt
@@ -20,10 +17,11 @@ src/main/kotlin/com/example/web/model/RegisterModel.kt
 src/main/kotlin/com/example/web/model/TokenResponse.kt
 src/main/kotlin/com/example/web/model/Unit.kt
 src/main/kotlin/com/example/web/model/UserInfo.kt
-src/main/kotlin/com/example/web/model/WeatherForecast.kt
 src/main/kotlin/org/openapitools/client/infrastructure/ApiAbstractions.kt
 src/main/kotlin/org/openapitools/client/infrastructure/ApiClient.kt
 src/main/kotlin/org/openapitools/client/infrastructure/ApiResponse.kt
+src/main/kotlin/org/openapitools/client/infrastructure/BigDecimalAdapter.kt
+src/main/kotlin/org/openapitools/client/infrastructure/BigIntegerAdapter.kt
 src/main/kotlin/org/openapitools/client/infrastructure/ByteArrayAdapter.kt
 src/main/kotlin/org/openapitools/client/infrastructure/Errors.kt
 src/main/kotlin/org/openapitools/client/infrastructure/LocalDateAdapter.kt
@@ -34,3 +32,5 @@ src/main/kotlin/org/openapitools/client/infrastructure/RequestConfig.kt
 src/main/kotlin/org/openapitools/client/infrastructure/RequestMethod.kt
 src/main/kotlin/org/openapitools/client/infrastructure/ResponseExtensions.kt
 src/main/kotlin/org/openapitools/client/infrastructure/Serializer.kt
+src/main/kotlin/org/openapitools/client/infrastructure/URIAdapter.kt
+src/main/kotlin/org/openapitools/client/infrastructure/UUIDAdapter.kt

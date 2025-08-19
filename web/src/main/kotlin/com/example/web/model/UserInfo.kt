@@ -16,7 +16,8 @@
 package com.example.web.model
 
 
-import com.google.gson.annotations.SerializedName
+import com.squareup.moshi.Json
+import com.squareup.moshi.JsonClass
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 
@@ -35,22 +36,22 @@ import kotlinx.parcelize.Parcelize
 
 data class UserInfo (
 
-    @SerializedName("id")
+    @Json(name = "id")
     val id: kotlin.Int? = null,
 
-    @SerializedName("name")
+    @Json(name = "name")
     val name: kotlin.String? = null,
 
-    @SerializedName("surname")
+    @Json(name = "surname")
     val surname: kotlin.String? = null,
 
-    @SerializedName("username")
+    @Json(name = "username")
     val username: kotlin.String? = null,
 
-    @SerializedName("email")
+    @Json(name = "email")
     val email: kotlin.String? = null,
 
-    @SerializedName("roles")
+    @Json(name = "roles")
     val roles: kotlin.collections.List<kotlin.String>? = null
 
 ) : Parcelable

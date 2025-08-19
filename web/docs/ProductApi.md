@@ -6,6 +6,7 @@ Method | HTTP request | Description
 ------------- | ------------- | -------------
 [**apiProductAddProductPost**](ProductApi.md#apiProductAddProductPost) | **POST** /api/Product/AddProduct | 
 [**apiProductGetAllProductsGet**](ProductApi.md#apiProductGetAllProductsGet) | **GET** /api/Product/GetAllProducts | 
+[**apiProductGetAllProductsTestOpenApiGenerateGet**](ProductApi.md#apiProductGetAllProductsTestOpenApiGenerateGet) | **GET** /api/Product/GetAllProductsTestOpenApiGenerate | 
 [**apiProductGetProductByBarcodeGet**](ProductApi.md#apiProductGetProductByBarcodeGet) | **GET** /api/Product/GetProductByBarcode | 
 [**apiProductGetProductFromOpenFoodFactsGet**](ProductApi.md#apiProductGetProductFromOpenFoodFactsGet) | **GET** /api/Product/GetProductFromOpenFoodFacts | 
 [**apiProductInitProductFromCSVPost**](ProductApi.md#apiProductInitProductFromCSVPost) | **POST** /api/Product/InitProductFromCSV | 
@@ -79,6 +80,49 @@ try {
     e.printStackTrace()
 } catch (e: ServerException) {
     println("5xx response calling ProductApi#apiProductGetAllProductsGet")
+    e.printStackTrace()
+}
+```
+
+### Parameters
+This endpoint does not need any parameter.
+
+### Return type
+
+null (empty response body)
+
+### Authorization
+
+
+Configure Bearer:
+    ApiClient.apiKey["Authorization"] = ""
+    ApiClient.apiKeyPrefix["Authorization"] = ""
+
+### HTTP request headers
+
+ - **Content-Type**: Not defined
+ - **Accept**: Not defined
+
+<a id="apiProductGetAllProductsTestOpenApiGenerateGet"></a>
+# **apiProductGetAllProductsTestOpenApiGenerateGet**
+> apiProductGetAllProductsTestOpenApiGenerateGet()
+
+
+
+### Example
+```kotlin
+// Import classes:
+//import org.openapitools.client.infrastructure.*
+//import com.example.web.model.*
+
+val apiInstance = ProductApi()
+try {
+    apiInstance.apiProductGetAllProductsTestOpenApiGenerateGet()
+} catch (e: ClientException) {
+    println("4xx response calling ProductApi#apiProductGetAllProductsTestOpenApiGenerateGet")
+    e.printStackTrace()
+} catch (e: ServerException) {
+    println("5xx response calling ProductApi#apiProductGetAllProductsTestOpenApiGenerateGet")
     e.printStackTrace()
 }
 ```

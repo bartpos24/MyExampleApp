@@ -23,7 +23,7 @@ import com.example.web.model.LoginModel
 import com.example.web.model.RegisterModel
 import com.example.web.model.TokenResponse
 
-import com.google.gson.annotations.SerializedName
+import com.squareup.moshi.Json
 
 import org.openapitools.client.infrastructure.ApiClient
 import org.openapitools.client.infrastructure.ApiResponse

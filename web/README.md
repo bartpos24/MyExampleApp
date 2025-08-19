@@ -49,11 +49,11 @@ Class | Method | HTTP request | Description
 *LoginApi* | [**apiLoginRegisterPost**](docs/LoginApi.md#apiloginregisterpost) | **POST** /api/Login/Register | 
 *ProductApi* | [**apiProductAddProductPost**](docs/ProductApi.md#apiproductaddproductpost) | **POST** /api/Product/AddProduct | 
 *ProductApi* | [**apiProductGetAllProductsGet**](docs/ProductApi.md#apiproductgetallproductsget) | **GET** /api/Product/GetAllProducts | 
+*ProductApi* | [**apiProductGetAllProductsTestOpenApiGenerateGet**](docs/ProductApi.md#apiproductgetallproductstestopenapigenerateget) | **GET** /api/Product/GetAllProductsTestOpenApiGenerate | 
 *ProductApi* | [**apiProductGetProductByBarcodeGet**](docs/ProductApi.md#apiproductgetproductbybarcodeget) | **GET** /api/Product/GetProductByBarcode | 
 *ProductApi* | [**apiProductGetProductFromOpenFoodFactsGet**](docs/ProductApi.md#apiproductgetproductfromopenfoodfactsget) | **GET** /api/Product/GetProductFromOpenFoodFacts | 
 *ProductApi* | [**apiProductInitProductFromCSVPost**](docs/ProductApi.md#apiproductinitproductfromcsvpost) | **POST** /api/Product/InitProductFromCSV | 
 *ProductApi* | [**apiProductTestApiDirectlyGet**](docs/ProductApi.md#apiproducttestapidirectlyget) | **GET** /api/Product/TestApiDirectly | 
-*WeatherForecastApi* | [**getWeatherForecast**](docs/WeatherForecastApi.md#getweatherforecast) | **GET** /WeatherForecast | 
 
 
 

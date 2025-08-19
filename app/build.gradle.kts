@@ -60,8 +60,8 @@ dependencies {
     // OpenAPI Generator dependencies
     implementation(libs.retrofit.core)
     implementation(libs.retrofit.converter.gson)
-    implementation(libs.okhttp.core)
-    implementation(libs.okhttp.logging)
+    implementation(libs.okhttp)
+    implementation(libs.okhttp.logging.interceptor)
     implementation(libs.gson)
     implementation(libs.threetenbp)
 

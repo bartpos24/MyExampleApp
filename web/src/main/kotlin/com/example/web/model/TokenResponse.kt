@@ -17,7 +17,8 @@ package com.example.web.model
 
 import com.example.web.model.UserInfo
 
-import com.google.gson.annotations.SerializedName
+import com.squareup.moshi.Json
+import com.squareup.moshi.JsonClass
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 
@@ -36,22 +37,22 @@ import kotlinx.parcelize.Parcelize
 
 data class TokenResponse (
 
-    @SerializedName("accessToken")
+    @Json(name = "accessToken")
     val accessToken: kotlin.String? = null,
 
-    @SerializedName("refreshToken")
+    @Json(name = "refreshToken")
     val refreshToken: kotlin.String? = null,
 
-    @SerializedName("accessTokenExpiry")
+    @Json(name = "accessTokenExpiry")
     val accessTokenExpiry: org.threeten.bp.OffsetDateTime? = null,
 
-    @SerializedName("refreshTokenExpiry")
+    @Json(name = "refreshTokenExpiry")
     val refreshTokenExpiry: org.threeten.bp.OffsetDateTime? = null,
 
-    @SerializedName("tokenType")
+    @Json(name = "tokenType")
     val tokenType: kotlin.String? = null,
 
-    @SerializedName("user")
+    @Json(name = "user")
     val user: UserInfo? = null
 
 ) : Parcelable

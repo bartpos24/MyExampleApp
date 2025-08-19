@@ -26,7 +26,7 @@ import org.threeten.bp.LocalDateTime
 import org.threeten.bp.LocalTime
 import org.threeten.bp.OffsetDateTime
 import org.threeten.bp.OffsetTime
-import com.google.gson.reflect.TypeToken
+import com.squareup.moshi.adapter
 
  val EMPTY_REQUEST: RequestBody = ByteArray(0).toRequestBody()
 
@@ -109,7 +109,7 @@ open class ApiClient(val baseUrl: String, val client: OkHttpClient = defaultClie
                 if (content == null) {
                     EMPTY_REQUEST
                 } else {
-                    Serializer.gson.toJson(content, T::class.java)
+                    Serializer.moshi.adapter(T::class.java).toJson(content)
                         .toRequestBody((mediaType ?: JsonMediaType).toMediaTypeOrNull())
                 }
             mediaType == XmlMediaType -> throw UnsupportedOperationException("xml not currently supported.")
@@ -119,6 +119,7 @@ open class ApiClient(val baseUrl: String, val client: OkHttpClient = defaultClie
             else -> throw UnsupportedOperationException("requestBody currently only supports JSON body, byte body and File body.")
         }
 
+    @OptIn(ExperimentalStdlibApi::class)
     protected inline fun <reified T: Any?> responseBody(body: ResponseBody?, mediaType: String? = JsonMediaType): T? {
         if(body == null) {
             return null
@@ -142,7 +143,7 @@ open class ApiClient(val baseUrl: String, val client: OkHttpClient = defaultClie
                 if (bodyContent.isEmpty()) {
                     return null
                 }
-                Serializer.gson.fromJson(bodyContent, (object: TypeToken<T>(){}).getType())
+                Serializer.moshi.adapter<T>().fromJson(bodyContent)
             }
             mediaType == OctetMediaType -> body.bytes() as? T
             else ->  throw UnsupportedOperationException("responseBody currently only supports JSON body.")
@@ -261,6 +262,6 @@ open class ApiClient(val baseUrl: String, val client: OkHttpClient = defaultClie
         formatter. It also easily allows to provide a simple way to define a custom date format pattern
         inside a gson/moshi adapter.
         */
-        return Serializer.gson.toJson(value, T::class.java).replace("\"", "")
+        return Serializer.moshi.adapter(T::class.java).toJson(value).replace("\"", "")
     }
 }

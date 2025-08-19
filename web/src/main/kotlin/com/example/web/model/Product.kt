@@ -18,7 +18,8 @@ package com.example.web.model
 import com.example.web.model.Barcode
 import com.example.web.model.Unit
 
-import com.google.gson.annotations.SerializedName
+import com.squareup.moshi.Json
+import com.squareup.moshi.JsonClass
 import android.os.Parcelable
 import kotlinx.parcelize.Parcelize
 
@@ -40,31 +41,31 @@ import kotlinx.parcelize.Parcelize
 
 data class Product (
 
-    @SerializedName("id")
+    @Json(name = "id")
     val id: kotlin.Int? = null,
 
-    @SerializedName("name")
+    @Json(name = "name")
     val name: kotlin.String? = null,
 
-    @SerializedName("brand")
+    @Json(name = "brand")
     val brand: kotlin.String? = null,
 
-    @SerializedName("capacity")
+    @Json(name = "capacity")
     val capacity: kotlin.String? = null,
 
-    @SerializedName("label")
+    @Json(name = "label")
     val label: kotlin.String? = null,
 
-    @SerializedName("isGeneral")
+    @Json(name = "isGeneral")
     val isGeneral: kotlin.Boolean? = null,
 
-    @SerializedName("unitId")
+    @Json(name = "unitId")
     val unitId: kotlin.Int? = null,
 
-    @SerializedName("unit")
+    @Json(name = "unit")
     val unit: Unit? = null,
 
-    @SerializedName("barcodes")
+    @Json(name = "barcodes")
     val barcodes: kotlin.collections.List<Barcode>? = null
 
 ) : Parcelable

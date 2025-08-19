@@ -24,9 +24,12 @@ android {
 }
 
 dependencies {
-    implementation(libs.retrofit.core)
-    implementation(libs.retrofit.converter.gson)
-    implementation(libs.okhttp.core)
-    implementation(libs.gson)
+    implementation(libs.stdlib)
+    implementation(libs.kotlin.reflect)
+    implementation(libs.moshi)
+    implementation(libs.moshi.kotlin)
+    implementation(libs.moshi.adapters)
+    implementation(libs.okhttp)
     implementation(libs.threetenbp)
+    testImplementation(libs.kotlintest.runner.junit5)
 }
